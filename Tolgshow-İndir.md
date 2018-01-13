@@ -1,0 +1,2 @@
+Tolgshow programının bu hafta ki yeni bölümü 3.bölümü yayınlandı. FOX TV de yayınlanan diziyi sitemizden 720p HD kalitesine logosuz ve sansürsüz olarak indirebilirsiniz. Tek yapmanız gereken mp4 formatında sunduğumuz dosyayı indirmek. Torrent olarak da indirebilirsiniz. Keyifli seyirler dileriz. 
+[Tolgshow 3.Bölüm İndir](http://indir.ninja/diziler/tolgshow-3-bolum-13-aralik-2018-13-01-2018-720p-hd-indir/)
